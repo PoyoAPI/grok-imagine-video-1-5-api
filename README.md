@@ -9,7 +9,7 @@ Focused server-side examples for building image-to-video workflows with Grok Ima
 
 Grok Imagine Video 1.5 is useful for turning a reference image into a fast social video draft, product motion test, or creator-tool animation preview.
 
-[Model Page](https://poyo.ai/models/grok-imagine-video-1-5) | [Docs](https://docs.poyo.ai/api-manual/video-series/grok-imagine-video-1-5) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/grok-imagine-video-1-5) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/video-series/grok-imagine-video-1-5) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
